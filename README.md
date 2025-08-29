@@ -69,7 +69,7 @@ This project demonstrates strong **full-stack development skills**, API integrat
 ## 🏗 Project Architecture  
 
 ```mermaid
-graph TD;
+graph TD
   A[Client - React + Redux] -->|REST API & WebSocket| B[Backend - Node + Express];
   B --> C[MongoDB Database];
   B --> D[Codeforces API];
@@ -102,4 +102,5 @@ graph TD;
     Problem: Structuring collections for users, requests, feed posts, and chat messages without redundancy but with fast queries.
 
     Solution: Designed normalized MongoDB schemas with Mongoose, used references (populate) for relationships, and indexed frequently queried fields.    
+
 
